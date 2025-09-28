@@ -1,0 +1,13 @@
+# Ignore IDE configs
+.idea/
+
+# Ignore folders
+adk-docs/
+adk-samples/
+demo/
+
+# Ignore test file
+test.py
+
+# Ignore only the .env inside Legal_agent
+Legal_agent/.env
